@@ -213,7 +213,7 @@ function service(
 const servicesSchemas: ServiceSchema[] = [
   service(
     "software-nach-mass",
-    "/softwareentwicklung-dach",
+    "/leistungen",
     "Software nach Maß für kleine Betriebe",
     "Custom Software Development",
     "Web-Anwendungen, die nach dem Ablauf eines kleinen Betriebs gebaut sind und Arbeit aus mehreren Programmen und Listen an einen Platz holen. Läuft auf der Infrastruktur des Betriebs und gehört ihm.",
@@ -227,7 +227,7 @@ const servicesSchemas: ServiceSchema[] = [
   ),
   service(
     "prozessautomatisierung",
-    "/prozessautomatisierung-allgaeu",
+    "/leistungen",
     "Abläufe zwischen Programmen verbinden",
     "Business Process Automation",
     "Programme miteinander verbinden, damit Daten nur einmal erfasst werden, zum Beispiel zwischen Shop, Warenwirtschaft, Buchhaltung und CRM.",
