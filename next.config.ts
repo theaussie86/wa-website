@@ -13,6 +13,11 @@ const nextConfig: NextConfig = {
       // Handwerk ist seit 26.07.2026 keine Zielgruppe mehr (Vault core/services.md).
       // Die Warteliste ist abgeschaltet, der aktuelle Lead-Magnet übernimmt.
       { source: "/ki-check-handwerk/:path*", destination: "/betriebs-interview", permanent: true },
+      // Lokale SEO-Landingpages entfernt (05.12.2026, #78): 0 Klicks in 16 Monaten
+      // laut Search Console. Die Leistungen stehen gesammelt auf /leistungen.
+      { source: "/prozessautomatisierung-allgaeu", destination: "/leistungen", permanent: true },
+      { source: "/ki-beratung-bayern", destination: "/leistungen", permanent: true },
+      { source: "/softwareentwicklung-dach", destination: "/leistungen", permanent: true },
     ];
   },
   images: {
