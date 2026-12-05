@@ -194,52 +194,13 @@ Direkt, auf Augenhöhe, per Du. Klartext statt Fachjargon. Aktive Verben. Der, d
 **Kein Druck (Fußzeile)**
 - Nicht jede Anfrage führt zu einer Zusammenarbeit, und das ist völlig in Ordnung. Wichtig ist, dass es für beide Seiten passt.
 
-## SEO-Landingpages (`local-seo-data.ts`)
+## SEO-Landingpages
 
-**Keyword-Disziplin:** `meta.title`, `hero.h1`, `schema.serviceName` und die Keyword-Phrasen in den Intro-Absätzen bleiben (dafür ranken die Seiten). Städtenamen, `useCases` und `serviceHighlights.features` bleiben ebenfalls. Nur `hero.subheadline`, `introduction.paragraphs`, `hero.trustBadges`, `meta.description` und `serviceHighlights.description` wechseln auf Du und die neue Botschaft. Anrede Du, Feind Warten, befähigt statt abhängig.
-
-### 1. Prozessautomatisierung Allgäu
-- **meta.title:** BLEIBT "Prozessautomatisierung im Allgäu | Weissteiner Automation"
-- **meta.description:** Wiederkehrende Abläufe automatisieren, damit dein Team Zeit gewinnt. Dein direkter Draht für Prozessautomatisierung in Memmingen und im ganzen Allgäu. In Tagen umgesetzt, nicht monatelang.
-- **trustBadges:** ["Standort Memmingen", "In Tagen umgesetzt", "Direkter Draht"]
-- **h1:** BLEIBT "Prozessautomatisierung im Allgäu"
-- **subheadline:** Als dein direkter Draht aus Memmingen automatisiere ich den Kleinkram, der dein Team täglich aufhält. Schnell umgesetzt, direkt in deiner Infrastruktur, und du bleibst Herr im eigenen Haus.
-- **introduction.paragraphs:**
-  1. Das Allgäu lebt vom Mittelstand: Handwerk in Kempten, Maschinenbau in Memmingen, Dienstleister am Bodensee. Überall dieselbe Sache, Abläufe, die täglich Zeit fressen. Rechnungen abtippen, Daten zwischen Systemen kopieren, Berichte zusammenstellen. Genau da setzt Prozessautomatisierung an.
-  2. Ich bin dein Partner vor Ort und kenne den regionalen Mittelstand. Keine überdimensionierten Enterprise-Lösungen, sondern pragmatische Automatisierung, die zu deinem Betrieb passt und in Tagen läuft statt in Monaten. Mit Sitz in Memmingen bin ich schnell bei dir, wenn du mich brauchst.
-  3. Der Unterschied zur Agentur: kein Wasserkopf, kein Warten auf den nächsten freien Slot. Ich richte dir die Werkzeuge so ein, dass du und dein Team selbst nachjustieren könnt. Befähigt statt abhängig.
-- **serviceHighlights.description:** Typische Abläufe, die Allgäuer Betriebe Zeit und Nerven kosten, und die ich schnell in den Griff bekomme.
-- **features / useCases / region / schema / relatedPages:** unverändert.
-
-### 2. KI-Beratung Bayern
-- **meta.title:** BLEIBT "KI-Beratung in Bayern | Weissteiner Automation"
-- **meta.description:** Pragmatische KI für den bayerischen Mittelstand. Ich zeig dir, wie du KI selbst nutzt: Dokumente, E-Mails, Anfragen. Ohne Hype, mit Ergebnissen.
-- **trustBadges:** ["Aus Bayern", "Ohne KI-Hype", "Selbst nutzbar"]
-- **h1:** BLEIBT "KI-Beratung in Bayern"
-- **subheadline:** KI muss nicht kompliziert sein. Ich zeig dir, wie du KI im Alltag praktisch einsetzt und selbst bedienst, ohne Buzzwords und mit messbaren Ergebnissen.
-- **introduction.paragraphs:**
-  1. Bayern lebt von seinem Mittelstand. Vom Automobilzulieferer in Schwaben bis zum Maschinenbauer in Oberbayern stellt sich dieselbe Frage: Wie nutze ich KI sinnvoll, ohne mich in teuren Experimenten zu verlieren?
-  2. Die Wahrheit: Was heute funktioniert, sind nicht die spektakulären Roboter aus den Medien, sondern praktische Werkzeuge, die deinem Team Arbeit abnehmen. Dokumente auslesen, E-Mails vorsortieren, Anfragen weiterleiten, Berichte zusammenfassen.
-  3. Als dein KI-Berater in Bayern helfe ich dir, die richtigen Anwendungsfälle zu finden. Nicht jedes Problem braucht KI, aber wo sie passt, spart sie enorm Zeit. Ich baue keine Blackbox, sondern richte KI so ein, dass du verstehst und selbst steuerst, was passiert. Einmal befähigt, nie wieder abhängig.
-- **serviceHighlights.description:** Keine Science-Fiction, sondern erprobte KI-Integrationen für den Mittelstand.
-- **features / useCases / region / schema / relatedPages:** unverändert.
-
-### 3. Softwareentwicklung DACH
-- **meta.title:** BLEIBT "Individuelle Softwareentwicklung DACH | Weissteiner Automation"
-- **meta.description:** Maßgeschneiderte Web- und App-Entwicklung für Deutschland, Österreich, Schweiz. Schnell umgesetzt, direkter Draht, ohne Agentur-Wasserkopf.
-- **trustBadges:** ["DACH-weit", "Fullstack", "Direkter Draht"]
-- **h1:** BLEIBT "Individuelle Softwareentwicklung für den DACH-Raum"
-- **subheadline:** Von meinem Büro im Allgäu aus baue ich maßgeschneiderte Softwarelösungen für Betriebe in Deutschland, Österreich und der Schweiz. Remote, schnell und ohne Umweg über einen Projektmanager.
-- **introduction.paragraphs:**
-  1. Der deutschsprachige Mittelstand hat besondere Anforderungen: Datenschutz nach DSGVO, Integration mit lokalen Systemen wie DATEV, branchenspezifische Abläufe, die kein Standardtool abbildet. Wenn Excel nicht mehr reicht und SaaS nicht passt, brauchst du individuelle Software.
-  2. Als Fullstack-Entwickler mit Fokus auf den DACH-Raum kenne ich diese Anforderungen. Ich baue Web-Anwendungen und APIs, die sich sauber in deine bestehende Infrastruktur einfügen. Keine überdimensionierten Enterprise-Systeme, sondern schlanke, wartbare Lösungen, die genau das tun, was du brauchst, und schnell live gehen.
-  3. Der Unterschied zur Agentur: Du redest direkt mit dem, der auch entwickelt. Kein Projektmanager dazwischen, keine wechselnden Entwickler, kein Warten auf den nächsten Slot. Und du bleibst Herr über deinen Code, dokumentiert und übergebbar.
-- **serviceHighlights.description:** Moderne Web-Technologien für praktische Business-Anwendungen.
-- **features / useCases / region / schema / relatedPages:** unverändert.
+Die lokalen SEO-Landingpages sind seit 05.12.2026 entfernt und leiten auf /leistungen um (#78).
 
 ---
 
 ## Noch offen
 
 - Echte Testimonials mit Freigabe (ein starkes Zitat als Blickfang).
-- Umsetzung: Copy in die Komponenten und `local-seo-data.ts` einpflegen (separater Schritt, Layout-Redesign siehe `docs/design/homepage-relaunch-brief.md`).
+- Umsetzung: Copy in die Komponenten einpflegen (separater Schritt, Layout-Redesign siehe `docs/design/homepage-relaunch-brief.md`).
