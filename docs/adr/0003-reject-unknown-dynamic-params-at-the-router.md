@@ -31,6 +31,24 @@ does that today, and any future one should be weighed against pinning its parame
 The gated guide is a partial exception: an unknown chapter answers 307 from `src/proxy.ts` before
 the router ever sees it, and only reaches the 404 path once a valid token is present.
 
+Known side effect: every request rejected by `dynamicParams = false` writes two lines to stderr,
+`Error: Internal: NoFallbackError` and `at ignore-listed frames` (issue #60). Unmatched URLs do not.
+Status and markup are unaffected. `NoFallbackError` is Next's internal signal for "no page for this
+param"; the main request path catches it (`server/base-server.js`, `server/lib/router-server.js`)
+and serves the not-found route. The log line comes from a second path (as of Next 16.3):
+`build/templates/app-page-runtime.js` throws the error from the response generator,
+`server/response-cache/index.js` hands that same promise to the server's internal `waitUntil` as
+well as to the caller, and `createInternalWaitUntil()` in `server/next-server.js` builds that
+`waitUntil` with `onError: console.error` (`server/after/awaiter.js`), which does not filter
+`NoFallbackError`. Upstream: https://github.com/vercel/next.js/issues/90537, unchanged through
+Next 16.5.0. The line is left in deliberately. Switching to `dynamicParams = true` or a slug guard
+in `src/proxy.ts` is ruled out above. Piping the server through a stderr filter in the container
+would stop Node from being PID 1, so Dokploy's `SIGTERM` and the exit code no longer arrive cleanly,
+and a content filter can swallow real errors. Wrapping `console.error` in `instrumentation.ts` or
+patching `node_modules` means patching Next's behaviour and breaks silently on upgrades. Recheck on
+every Next upgrade: start `node .next/standalone/server.js`, request an unknown `/blog/<slug>`, and
+delete this paragraph once the line is gone.
+
 `npm run check:404` guards both failure modes - a 200 on a dead URL and a 404 with an empty body -
 and runs in CI against the built application. It covers router-rejected paths only; there is no
 route left whose 404 depends on `notFound()`.

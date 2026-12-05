@@ -41,7 +41,10 @@ export async function generateMetadata({ params }: Params): Promise<Metadata> {
 // von hier aus liefert die leere Next-Fehlerhülle statt der Not-Found-Seite,
 // siehe docs/adr/0003-reject-unknown-dynamic-params-at-the-router.md. Tragfähig,
 // weil `_posts/` im Image liegt und ein neuer Artikel ohnehin einen neuen Build
-// bedeutet - die Liste unten ist damit vollständig.
+// bedeutet - die Liste unten ist damit vollständig. Jede abgelehnte URL
+// schreibt dabei `Error: Internal: NoFallbackError` ins Serverlog. Das ist
+// Next-interne Ablaufsteuerung, kein Fehler - siehe "Known side effect" im
+// selben ADR.
 export const dynamicParams = false;
 
 export async function generateStaticParams() {
