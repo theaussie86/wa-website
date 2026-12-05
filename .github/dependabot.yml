@@ -1,0 +1,27 @@
+# Hält die Action-Referenzen in .github/workflows aktuell (#54). Auslöser war
+# #41: sieben Refs wurden von Hand gehoben, erst nachdem GitHub eine
+# Node-20-Deprecation in jeden Lauf geschrieben hatte.
+#
+# npm ist bewusst nicht dabei - das wäre ein eigenes Issue.
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    # "/" deckt .github/workflows ab.
+    directory: /
+    schedule:
+      # Wöchentlich: monatlich wäre leiser, würde Security-Bumps aber
+      # bis zu vier Wochen liegen lassen.
+      interval: weekly
+    commit-message:
+      prefix: chore
+      include: scope
+    # Ein PR pro Familie statt pro Action. Die Bumps fallen ohnehin gemeinsam
+    # an, und so bleiben wenige PRs übrig, die sich bei Bedarf weiter zu
+    # einem Commit bündeln lassen (Skill batch-dependabot).
+    groups:
+      actions:
+        patterns:
+          - "actions/*"
+      docker:
+        patterns:
+          - "docker/*"
