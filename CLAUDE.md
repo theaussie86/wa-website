@@ -2,7 +2,7 @@
 
 ### Issue tracker
 
-Issues live in GitHub Issues at github.com/theaussie86/wa-website. See `docs/agents/issue-tracker.md`.
+Issues and specs live in Linear (project `Website Weissteiner Automation`, team key `WEI`, via the Linear MCP), not in GitHub Issues. Code and PRs stay on GitHub (theaussie86/wa-website). See `docs/agents/issue-tracker.md`.
 
 ### Triage labels
 
