@@ -30,6 +30,7 @@ for (let iteration = 1; iteration <= MAX_ITERATIONS; iteration++) {
     },
   });
 
+  let finished = false;
   try {
     const implement = await sandbox.run({
       name: "implementer",
@@ -41,16 +42,16 @@ for (let iteration = 1; iteration <= MAX_ITERATIONS; iteration++) {
 
     if (implement.commits.length === 0) {
       console.log("Keine Commits: nichts mehr zu tun oder alles blockiert.");
-      break;
+      finished = true;
+    } else {
+      await sandbox.run({
+        name: "reviewer",
+        maxIterations: 1,
+        agent: sandcastle.claudeCode(MODEL),
+        promptFile: "./.sandcastle/review-prompt.md",
+        promptArgs: { BRANCH: branch },
+      });
     }
-
-    await sandbox.run({
-      name: "reviewer",
-      maxIterations: 1,
-      agent: sandcastle.claudeCode(MODEL),
-      promptFile: "./.sandcastle/review-prompt.md",
-      promptArgs: { BRANCH: branch },
-    });
   } finally {
     await sandbox.close();
   }
@@ -59,4 +60,6 @@ for (let iteration = 1; iteration <= MAX_ITERATIONS; iteration++) {
   // Sandcastle-Branch bleibt dann zum Mergen von Hand stehen.
   execFileSync("git", ["merge", "--ff-only", branch], { stdio: "inherit" });
   execFileSync("git", ["branch", "-d", branch], { stdio: "inherit" });
+
+  if (finished) break;
 }
