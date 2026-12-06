@@ -109,5 +109,5 @@ Schritte in `docs/plans`.
 
 ## Beitragen
 
-Aufgaben werden als GitHub Issues geführt, siehe `docs/agents/issue-tracker.md`.
+Aufgaben werden in Linear geführt (Projekt `Website Weissteiner Automation`), siehe `docs/agents/issue-tracker.md`.
 Architekturentscheidungen landen als ADR in `docs/adr`.
